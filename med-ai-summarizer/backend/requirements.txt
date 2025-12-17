@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+python-multipart
+openai
+python-dotenv
+azure-ai-formrecognizer
+google-cloud-documentai
+pydantic
+PyMuPDF
+gunicorn
+fastapi-utils
+sqlalchemy
+psycopg[binary]
+pgvector
